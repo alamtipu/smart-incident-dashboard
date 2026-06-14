@@ -1,2 +1,2 @@
-# smart-incident-dashboard
-AI-powered incident monitoring dashboard built with Spring Boot and React
+# Smart Incident Dashboard
+AI-powered incident monitoring dashboard designed to help operations teams identify, track, and analyze production incidents.
